@@ -20,8 +20,8 @@ Ensure you have the following installed on your system:
 
 1.  **Clone the repository**:
     ```bash
-    git clone <YOUR_REPOSITORY_URL>
-    cd <YOUR_PROJECT_FOLDER>
+    git clone https://github.com/matheussantozqa/cypress-realworld-app-study-1
+    cd C:/Users/User/Desktop/TI/QA/LUME_STACK_QA/PROJETOS/CYPRESS/REAL_WORL_APP/1/REPO/cypress-realworld-app
     ```
 
 2.  **Install dependencies:**
