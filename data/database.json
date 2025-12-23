@@ -11,7 +11,7 @@
       "phoneNumber": "398-225-9900",
       "avatar": "https://avatars.dicebear.com/api/human/uBmeaz5pX.svg",
       "defaultPrivacyLevel": "public",
-      "balance": 150953,
+      "balance": 155953,
       "createdAt": "2023-03-09T22:26:40.101Z",
       "modifiedAt": "2024-03-07T10:07:57.580Z"
     },
@@ -26,7 +26,7 @@
       "phoneNumber": "410-786-2112",
       "avatar": "https://avatars.dicebear.com/api/human/GjWovtg2hr.svg",
       "defaultPrivacyLevel": "private",
-      "balance": 93026,
+      "balance": 88026,
       "createdAt": "2023-04-23T13:52:10.979Z",
       "modifiedAt": "2024-03-07T09:07:46.709Z"
     },
@@ -9855,6 +9855,18 @@
       "requestResolvedAt": "",
       "createdAt": "2023-11-10T07:15:28.127Z",
       "modifiedAt": "2024-03-07T21:58:09.668Z"
+    },
+    {
+      "id": "t6ypCO5Hg",
+      "uuid": "0ae28e09-931a-4eb0-9725-adebe4405574",
+      "amount": 5000,
+      "description": "Payment for dinner",
+      "receiverId": "uBmeaz5pX",
+      "senderId": "GjWovtg2hr",
+      "privacyLevel": "private",
+      "status": "complete",
+      "createdAt": "2025-12-23T13:10:15.817Z",
+      "modifiedAt": "2025-12-23T13:10:15.817Z"
     }
   ],
   "likes": [
@@ -10431,6 +10443,16 @@
       "isRead": false,
       "createdAt": "2024-02-01T18:53:45.699Z",
       "modifiedAt": "2024-03-07T17:13:52.110Z"
+    },
+    {
+      "id": "eX3sUI2Yhb",
+      "uuid": "1af31cdd-cf1c-413f-b755-fc88eeb59007",
+      "userId": "uBmeaz5pX",
+      "transactionId": "t6ypCO5Hg",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2025-12-23T13:10:15.845Z",
+      "modifiedAt": "2025-12-23T13:10:15.845Z"
     }
   ],
   "banktransfers": [
