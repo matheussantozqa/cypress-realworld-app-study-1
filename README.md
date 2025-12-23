@@ -13,6 +13,7 @@ Follow these steps to set up the project, run the application, and execute the E
 Ensure you have the following installed on your system:
 
 | **Node.js** | 20.19.6 | JavaScript runtime environment |
+
 | **Yarn** | v1.22.22 | Package manager for dependencies |
 
 ### Installation
@@ -72,7 +73,7 @@ The key directories for the automation suite are:
 | Directory | Purpose |
 | :--- | :--- |
 | `cypress/` | Contains all Cypress-related files: E2E test files, fixtures, support commands, and configuration. |
-| `data/` | **(Your Custom Folder)** Stores test data, such as JSON files or other data sources used by the tests. |
+| `data/` | Stores test data, such as JSON files or other data sources used by the tests. |
 | `cypress.config.js` | The main configuration file for Cypress. |
 | `package.json` | Defines project metadata, dependencies, and all available scripts (`start`, `cypress open`, etc.). |
 
