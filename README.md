@@ -51,7 +51,7 @@ There are two main ways to run the E2E tests:
 Use this mode for development, debugging, and watching tests run in real-time.
 
 ```bash
-yarn cypress open
+npx cypress open
 ```
 
 This command will open the Cypress Test Runner application, allowing you to select a browser and a specific test file to run.
@@ -61,7 +61,7 @@ This command will open the Cypress Test Runner application, allowing you to sele
 Use this mode for Continuous Integration (CI) environments or for running all tests quickly from the terminal without opening the browser interface.
 
 ```bash
-yarn cypress run
+npx cypress run
 ```
 
 This command will execute all tests defined in your Cypress configuration and output the results directly to the console.
